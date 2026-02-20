@@ -1,0 +1,15 @@
+<odoo>
+    <menuitem id="menu_incidencias_root" name="Incidencias" sequence="10"/>
+
+    <menuitem id="menu_incidencias_incidencias"
+              name="Incidencias"
+              parent="menu_incidencias_root"
+              action="action_incidencias"
+              sequence="10"/>
+
+    <menuitem id="menu_incidencias_tipos"
+              name="Tipos"
+              parent="menu_incidencias_root"
+              action="action_tipos"
+              sequence="20"/>
+</odoo>

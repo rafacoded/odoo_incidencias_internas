@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_incidencia_user,incidencias.incidencia,model_incidencias_incidencia,incidencias_internas.group_incidencias_user,1,1,1,0
+access_tipo_user,incidencias.tipo,model_incidencias_tipo,incidencias_internas.group_incidencias_user,1,1,1,0
