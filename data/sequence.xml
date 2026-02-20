@@ -1,0 +1,8 @@
+<odoo>
+    <record id="seq_incidencia" model="ir.sequence">
+        <field name="name">Secuencia Incidencia</field>
+        <field name="code">incidencias.incidencia</field>
+        <field name="prefix">INC</field>
+        <field name="padding">4</field>
+    </record>
+</odoo>
