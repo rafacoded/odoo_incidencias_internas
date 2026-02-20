@@ -38,7 +38,8 @@
 
                 <sheet>
                     <group>
-                        <field name="name"/>
+                        <field name="name" readonly="1"/>
+                        <field name="titulo"/>
                         <field name="tipo_id"/>
                     </group>
 
